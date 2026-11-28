@@ -33,6 +33,7 @@ void ScreenManager::scroolUpdate() {
   static uint32_t lastRender = 0;
   if (_currentScr && _currentScr->_isDynamic && (millis() - lastRender > 1000)) {
     _currentScr->dynamicRender();
+    _cursor.flush();
     lastRender = millis();
   }
 }
@@ -109,6 +110,7 @@ void ScreenManager::onUp() {
   if (_currentScr  && _currentScr->_isReactive) {
     _currentScr->onUp();
     _currentScr->render();
+    _cursor.flush();
   }
 }
 
@@ -119,6 +121,7 @@ void ScreenManager::onDown() {
   if (_currentScr && _currentScr->_isReactive) {
     _currentScr->onDown();
     _currentScr->render();
+    _cursor.flush();
   }
 }
 
@@ -128,6 +131,7 @@ void ScreenManager::onDown() {
 void ScreenManager::onSelect() {
   if (_currentScr) {
     _currentScr->onSelect();
+    _cursor.flush();
   }
 }
 
@@ -161,5 +165,6 @@ void ScreenManager::_setCurrentScr(ScreenId id) {
     _currentScr->_cursor = &_cursor;
     _cursor.clear();  // potresti anche riempire di spazi in render e togliere questo
     _currentScr->render();
+    _cursor.flush();
   }
 }
