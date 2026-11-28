@@ -1,7 +1,7 @@
 #ifndef SCREEN_H
 #define SCREEN_H
 #include <functional>
-#include "display/lcd_cursor.h"
+#include "display/draw_tools/lcd_cursor.h"
 
 enum class ScreenId {BT, FM, Analog, Home, Source};
 

@@ -13,7 +13,7 @@ void ScreenBT::render() {
 }
 
 void ScreenBT::dynamicRender() {
-  _cursor->printAutoScroll(_dev_name, 1, 5);
+  //_cursor->printAutoScroll(_dev_name, 1, 5);
 }
 
 void ScreenBT::setDLabel(const char* label, uint8_t label_id) {

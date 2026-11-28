@@ -74,8 +74,8 @@ void ScreenFM::dynamicRender() {
     case state::IDLE:
     case state::FREQ: 
     case state::MODE:
-      _cursor->printAutoScroll(_station_name, 1, 0);
-      _cursor->printAutoScroll(_song_name, 2, 0);
+      //_cursor->printAutoScroll(_station_name, 1, 0);
+      //_cursor->printAutoScroll(_song_name, 2, 0);
     default: break;
   }
 }

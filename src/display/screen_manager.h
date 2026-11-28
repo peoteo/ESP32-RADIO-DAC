@@ -1,7 +1,7 @@
 #ifndef SCREEN_MANAGER_H
 #define SCREEN_MANAGER_H
 
-#include "display/lcd_cursor.h"
+#include "display/draw_tools/lcd_cursor.h"
 #include "display/screens/screen.h"
 #include "display/screens/screen_bt.h"
 #include "display/screens/screen_fm.h"

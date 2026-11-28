@@ -3,13 +3,13 @@
 #include "BluetoothA2DPSink.h"
 
 #include "config.h"
-#include "display/lcd_cursor.h"
-#include "display/encoder.h"
+#include "display/draw_tools/lcd_cursor.h"
+#include "hardware/encoder.h"
 #include "display/screen_manager.h"
 
 
 LiquidCrystal_PCF8574 lcd(LCD_ADR);
-LCD_cursor cursor(lcd, 4, 20);
+LCD_cursor cursor(lcd);
 Encoder encoder(ROTARY_PIN_A, ROTARY_PIN_B, ROTARY_BTN);
 ScreenManager screen(cursor);
 
